@@ -7,7 +7,7 @@ window.TUNICATE_GENOMES = {
   // Date this dataset was last refreshed from NCBI/TUNOME (YYYY-MM-DD).
   // Bump this whenever you update the data — it is shown on the page as a
   // staleness cue and reminder to re-run the update (see UPDATING.md).
-  updated: "2026-11-10",
+  updated: "2026-12-01",
 
   // Optional subtitle shown next to each order's group header (scientific only).
   orderSubtitles: {},
@@ -304,7 +304,7 @@ window.TUNICATE_GENOMES = {
     ]},
     { sp: "Clavelina lepadiformis", taxid: 159417, family: "Clavelinidae", order: "Aplousobranchia", cls: "Ascidiacea", asm: [
       { n: "kaClaLepa1.1", acc: "GCA_947623445.1", level: "Chromosome", chrPct: 98.6, size: "210 Mb", year: 2022, ref: "Reference", refseq: "GCF_947623445.1", note: "Sanger ToL, chromosome-level. Light-bulb sea squirt. RefSeq GCF_947623445.1. Alt haplotype GCA_947623165.1." },
-      { n: "kaClaLepa18-hap1.1", acc: "GCA_982319195.1", level: "Chromosome", chrPct: 91.8, size: "194 Mb", year: 2026, note: "NBIS (Sweden), 9 chromosomes. Hap2 kaClaLepa18-hap2.1 GCA_982319175.1 (219 Mb, 84.7% anchored)." },
+      { n: "kaClaLepa18-hap1.2", acc: "GCA_982319195.2", level: "Chromosome", chrPct: 91.8, size: "194 Mb", year: 2026, note: "NBIS (Sweden), 9 chromosomes. Hap2 kaClaLepa18-hap2.2 GCA_982319175.2 (219 Mb, 84.6% anchored). Both haplotypes re-versioned by NCBI 2026-11-16/17 (.1 → .2; level and size unchanged)." },
       { n: "Cllepa_BANY2021", acc: "GCA_961645235.1", level: "Contig", size: "234 Mb", year: 2024, gm: true, note: "CNRS contig assembly (with GCA_963966165.1 — likely two cryptic species). Carries the ANISEED/TUNOME gene model." },
     ]},
     { sp: "Pycnoclavella producta", taxid: 439819, family: "Clavelinidae", order: "Aplousobranchia", cls: "Ascidiacea", asm: [
