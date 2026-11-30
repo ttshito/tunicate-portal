@@ -11,6 +11,16 @@ same day, add bullets under that day's heading rather than a new one.
 
 ---
 
+## 2026-12-01
+
+### Data
+- From NCBI (flagged by ncbi-watch, issue #29): *Clavelina lepadiformis* kaClaLepa18 (NBIS)
+  re-versioned in place — hap1 GCA_982319195.1 → **.2** (kaClaLepa18-hap1.2, released 2026-11-17)
+  and hap2 GCA_982319175.1 → **.2** (kaClaLepa18-hap2.2, 2026-11-16). Level (Chromosome, 9
+  chromosomes) and sizes (194 / 219 Mb) unchanged; anchored share recomputed: hap1 91.8 %
+  (unchanged), hap2 84.6 % (was 84.7 %). No new species. Gene-model count unchanged.
+  Data date and `?v=` → 2026-12-01.
+
 ## 2026-11-10
 
 ### Data
